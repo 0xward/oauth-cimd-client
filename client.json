@@ -2,9 +2,17 @@
   "client_id": "https://0xward.github.io/oauth-cimd-client/client.json",
   "client_name": "Uji Sempit Client",
   "client_uri": "https://github.com/0xward/oauth-cimd-client",
-  "redirect_uris": ["http://localhost:8765/callback"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "http://localhost:8765/callback",
+    "https://0xward.github.io/oauth-cimd-client/callback.html"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "scope": "openid profile email offline_access"
 }
